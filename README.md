@@ -45,6 +45,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0498-diagonal-traverse](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0498-diagonal-traverse/) | Medium |
 | [0503-next-greater-element-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0503-next-greater-element-ii/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0540-single-element-in-a-sorted-array/) | Medium |
+| [0605-can-place-flowers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0605-can-place-flowers/) | Easy |
 | [0729-my-calendar-i](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0729-my-calendar-i/) | Medium |
 | [0735-asteroid-collision](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0735-asteroid-collision/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0875-koko-eating-bananas/) | Medium |
@@ -88,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0055-jump-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0055-jump-game/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0410-split-array-largest-sum/) | Hard |
+| [0605-can-place-flowers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0605-can-place-flowers/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3727-maximum-alternating-sum-of-squares/) | Medium |
