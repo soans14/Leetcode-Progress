@@ -91,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
+| [3566-partition-array-into-two-equal-product-subsets](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3566-partition-array-into-two-equal-product-subsets/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3727-maximum-alternating-sum-of-squares/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -233,6 +234,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0206-reverse-linked-list](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0206-reverse-linked-list/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1922-count-good-numbers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1922-count-good-numbers/) | Medium |
+| [3566-partition-array-into-two-equal-product-subsets](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3566-partition-array-into-two-equal-product-subsets/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -317,6 +319,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2778-sum-of-squares-of-special-elements/) | Easy |
+| [3566-partition-array-into-two-equal-product-subsets](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3566-partition-array-into-two-equal-product-subsets/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -450,4 +453,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0078-subsets](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0090-subsets-ii/) | Medium |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0405-convert-a-number-to-hexadecimal/) | Easy |
+| [3566-partition-array-into-two-equal-product-subsets](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3566-partition-array-into-two-equal-product-subsets/) | Medium |
 <!---LeetCode Topics End-->
