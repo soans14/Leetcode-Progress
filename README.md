@@ -48,6 +48,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0033-search-in-rotated-sorted-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0033-search-in-rotated-sorted-array/) | Medium |
 | [0039-combination-sum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0040-combination-sum-ii/) | Medium |
+| [0051-n-queens](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0051-n-queens/) | Hard |
 | [0055-jump-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0055-jump-game/) | Medium |
 | [0078-subsets](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0078-subsets/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0081-search-in-rotated-sorted-array-ii/) | Medium |
@@ -458,6 +459,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0022-generate-parentheses](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0040-combination-sum-ii/) | Medium |
+| [0051-n-queens](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0090-subsets-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0216-combination-sum-iii/) | Medium |
@@ -472,4 +474,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3566-partition-array-into-two-equal-product-subsets/) | Medium |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3955-valid-binary-strings-with-cost-limit/) | Medium |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
