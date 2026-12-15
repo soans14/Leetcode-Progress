@@ -176,6 +176,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1823-find-the-winner-of-the-circular-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1903-largest-odd-number-in-string/) | Easy |
 | [1922-count-good-numbers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1922-count-good-numbers/) | Medium |
+| [2396-strictly-palindromic-number](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2396-strictly-palindromic-number/) | Medium |
 | [2409-count-days-spent-together](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2409-count-days-spent-together/) | Easy |
 | [3360-stone-removal-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3360-stone-removal-game/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -270,6 +271,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0541-reverse-string-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0541-reverse-string-ii/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0876-middle-of-the-linked-list/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [2396-strictly-palindromic-number](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2396-strictly-palindromic-number/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -464,6 +466,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1033-moving-stones-until-consecutive](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1033-moving-stones-until-consecutive/) | Medium |
 | [1227-airplane-seat-assignment-probability](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1227-airplane-seat-assignment-probability/) | Medium |
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1503-last-moment-before-all-ants-fall-out-of-a-plank/) | Medium |
+| [2396-strictly-palindromic-number](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2396-strictly-palindromic-number/) | Medium |
 ## Probability and Statistics
 | Problem Name | Difficulty |
 | ------- | ------- |
