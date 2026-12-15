@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2409-count-days-spent-together](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2409-count-days-spent-together/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
+| [3227-vowels-game-in-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3227-vowels-game-in-a-string/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3863-minimum-operations-to-sort-a-string/) | Medium |
@@ -178,6 +179,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1922-count-good-numbers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1922-count-good-numbers/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2396-strictly-palindromic-number/) | Medium |
 | [2409-count-days-spent-together](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2409-count-days-spent-together/) | Easy |
+| [3227-vowels-game-in-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3227-vowels-game-in-a-string/) | Medium |
 | [3360-stone-removal-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3360-stone-removal-game/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3723-maximize-sum-of-squares-of-digits/) | Medium |
@@ -439,6 +441,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0877-stone-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0877-stone-game/) | Medium |
+| [3227-vowels-game-in-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3227-vowels-game-in-a-string/) | Medium |
 ## Zero-Sum Game
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -467,6 +470,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1227-airplane-seat-assignment-probability](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1227-airplane-seat-assignment-probability/) | Medium |
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1503-last-moment-before-all-ants-fall-out-of-a-plank/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2396-strictly-palindromic-number/) | Medium |
+| [3227-vowels-game-in-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3227-vowels-game-in-a-string/) | Medium |
 ## Probability and Statistics
 | Problem Name | Difficulty |
 | ------- | ------- |
