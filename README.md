@@ -68,6 +68,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0525-contiguous-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0525-contiguous-array/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0540-single-element-in-a-sorted-array/) | Medium |
 | [0605-can-place-flowers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0605-can-place-flowers/) | Easy |
+| [0622-design-circular-queue](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0622-design-circular-queue/) | Medium |
 | [0729-my-calendar-i](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0729-my-calendar-i/) | Medium |
 | [0735-asteroid-collision](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0735-asteroid-collision/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0875-koko-eating-bananas/) | Medium |
@@ -244,6 +245,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0160-intersection-of-two-linked-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0206-reverse-linked-list/) | Easy |
+| [0622-design-circular-queue](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0622-design-circular-queue/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0876-middle-of-the-linked-list/) | Easy |
 | [1472-design-browser-history](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1472-design-browser-history/) | Medium |
 ## Recursion
@@ -273,6 +275,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0622-design-circular-queue](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0622-design-circular-queue/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1823-find-the-winner-of-the-circular-game/) | Medium |
 ## Tree
@@ -368,6 +371,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0155-min-stack](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0173-binary-search-tree-iterator/) | Medium |
+| [0622-design-circular-queue](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0622-design-circular-queue/) | Medium |
 | [0729-my-calendar-i](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0729-my-calendar-i/) | Medium |
 | [0901-online-stock-span](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0901-online-stock-span/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1352-product-of-the-last-k-numbers/) | Medium |
