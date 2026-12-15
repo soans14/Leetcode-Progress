@@ -159,6 +159,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0150-evaluate-reverse-polish-notation](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0168-excel-sheet-column-title/) | Easy |
 | [0223-rectangle-area](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0223-rectangle-area/) | Medium |
+| [0319-bulb-switcher](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0537-complex-number-multiplication](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0537-complex-number-multiplication/) | Medium |
@@ -457,6 +458,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [1033-moving-stones-until-consecutive](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1033-moving-stones-until-consecutive/) | Medium |
 | [1227-airplane-seat-assignment-probability](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1227-airplane-seat-assignment-probability/) | Medium |
 ## Probability and Statistics
