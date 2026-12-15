@@ -190,6 +190,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2526-find-consecutive-integers-from-a-data-stream/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -281,6 +282,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0641-design-circular-deque](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0641-design-circular-deque/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1823-find-the-winner-of-the-circular-game/) | Medium |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2526-find-consecutive-integers-from-a-data-stream/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -381,6 +383,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1352-product-of-the-last-k-numbers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1357-apply-discount-every-n-orders/) | Medium |
 | [1472-design-browser-history](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1472-design-browser-history/) | Medium |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2526-find-consecutive-integers-from-a-data-stream/) | Medium |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -391,6 +394,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0901-online-stock-span](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0901-online-stock-span/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 | [1472-design-browser-history](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1472-design-browser-history/) | Medium |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2526-find-consecutive-integers-from-a-data-stream/) | Medium |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -408,6 +412,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1267-count-servers-that-communicate](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2526-find-consecutive-integers-from-a-data-stream/) | Medium |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
