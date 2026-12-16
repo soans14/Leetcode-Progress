@@ -166,6 +166,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0223-rectangle-area](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0223-rectangle-area/) | Medium |
 | [0319-bulb-switcher](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0405-convert-a-number-to-hexadecimal/) | Easy |
+| [0445-add-two-numbers-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0445-add-two-numbers-ii/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0537-complex-number-multiplication](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0537-complex-number-multiplication/) | Medium |
 | [0877-stone-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0877-stone-game/) | Medium |
@@ -232,6 +233,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0150-evaluate-reverse-polish-notation](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0173-binary-search-tree-iterator/) | Medium |
+| [0445-add-two-numbers-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0445-add-two-numbers-ii/) | Medium |
 | [0496-next-greater-element-i](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0503-next-greater-element-ii/) | Medium |
 | [0735-asteroid-collision](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0735-asteroid-collision/) | Medium |
@@ -256,6 +258,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0160-intersection-of-two-linked-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0206-reverse-linked-list/) | Easy |
+| [0445-add-two-numbers-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0445-add-two-numbers-ii/) | Medium |
 | [0622-design-circular-queue](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0622-design-circular-queue/) | Medium |
 | [0641-design-circular-deque](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0641-design-circular-deque/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0876-middle-of-the-linked-list/) | Easy |
