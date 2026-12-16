@@ -262,6 +262,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0160-intersection-of-two-linked-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0206-reverse-linked-list/) | Easy |
+| [0328-odd-even-linked-list](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0328-odd-even-linked-list/) | Medium |
 | [0445-add-two-numbers-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0445-add-two-numbers-ii/) | Medium |
 | [0622-design-circular-queue](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0622-design-circular-queue/) | Medium |
 | [0641-design-circular-deque](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0641-design-circular-deque/) | Medium |
