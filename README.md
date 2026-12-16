@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0131-palindrome-partitioning](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0131-palindrome-partitioning/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0151-reverse-words-in-a-string/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0168-excel-sheet-column-title/) | Easy |
+| [0282-expression-add-operators](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0282-expression-add-operators/) | Hard |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0537-complex-number-multiplication](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0537-complex-number-multiplication/) | Medium |
 | [0541-reverse-string-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0541-reverse-string-ii/) | Easy |
@@ -166,6 +167,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0150-evaluate-reverse-polish-notation](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0168-excel-sheet-column-title/) | Easy |
 | [0223-rectangle-area](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0223-rectangle-area/) | Medium |
+| [0282-expression-add-operators](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0282-expression-add-operators/) | Hard |
 | [0319-bulb-switcher](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0319-bulb-switcher/) | Medium |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0445-add-two-numbers-ii/) | Medium |
@@ -514,6 +516,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0090-subsets-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0090-subsets-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0216-combination-sum-iii/) | Medium |
+| [0282-expression-add-operators](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0282-expression-add-operators/) | Hard |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3955-valid-binary-strings-with-cost-limit/) | Medium |
 ## Bit Manipulation
