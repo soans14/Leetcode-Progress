@@ -344,6 +344,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0129-sum-root-to-leaf-numbers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0144-binary-tree-preorder-traversal/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0386-lexicographical-numbers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0386-lexicographical-numbers/) | Medium |
 | [0437-path-sum-iii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0437-path-sum-iii/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1305-all-elements-in-two-binary-search-trees/) | Medium |
@@ -560,4 +561,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0037-sudoku-solver/) | Hard |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0386-lexicographical-numbers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0386-lexicographical-numbers/) | Medium |
 <!---LeetCode Topics End-->
