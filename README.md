@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0131-palindrome-partitioning](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0131-palindrome-partitioning/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0151-reverse-words-in-a-string/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0168-excel-sheet-column-title/) | Easy |
+| [0257-binary-tree-paths](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0257-binary-tree-paths/) | Easy |
 | [0282-expression-add-operators](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0282-expression-add-operators/) | Hard |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0537-complex-number-multiplication](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0537-complex-number-multiplication/) | Medium |
@@ -334,6 +335,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0144-binary-tree-preorder-traversal](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0144-binary-tree-preorder-traversal/) | Easy |
 | [0173-binary-search-tree-iterator](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0173-binary-search-tree-iterator/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0257-binary-tree-paths](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0257-binary-tree-paths/) | Easy |
 | [0437-path-sum-iii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0437-path-sum-iii/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0450-delete-node-in-a-bst/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0700-search-in-a-binary-search-tree/) | Easy |
@@ -356,6 +358,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0129-sum-root-to-leaf-numbers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0144-binary-tree-preorder-traversal/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0257-binary-tree-paths](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0257-binary-tree-paths/) | Easy |
 | [0386-lexicographical-numbers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0386-lexicographical-numbers/) | Medium |
 | [0437-path-sum-iii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0437-path-sum-iii/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
@@ -379,6 +382,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0144-binary-tree-preorder-traversal](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0144-binary-tree-preorder-traversal/) | Easy |
 | [0173-binary-search-tree-iterator](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0173-binary-search-tree-iterator/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0257-binary-tree-paths](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0257-binary-tree-paths/) | Easy |
 | [0437-path-sum-iii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0437-path-sum-iii/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0450-delete-node-in-a-bst/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0700-search-in-a-binary-search-tree/) | Easy |
@@ -557,6 +561,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0113-path-sum-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0113-path-sum-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0216-combination-sum-iii/) | Medium |
+| [0257-binary-tree-paths](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0257-binary-tree-paths/) | Easy |
 | [0282-expression-add-operators](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0282-expression-add-operators/) | Hard |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3955-valid-binary-strings-with-cost-limit/) | Medium |
