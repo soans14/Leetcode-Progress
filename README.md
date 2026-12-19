@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1903-largest-odd-number-in-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2409-count-days-spent-together/) | Easy |
@@ -45,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1929-concatenation-of-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1929-concatenation-of-array/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3360-stone-removal-game/) | Easy |
@@ -107,6 +109,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1901-find-a-peak-element-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1901-find-a-peak-element-ii/) | Medium |
 | [1929-concatenation-of-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1929-concatenation-of-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
 | [2274-maximum-consecutive-floors-without-special-floors](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2274-maximum-consecutive-floors-without-special-floors/) | Medium |
