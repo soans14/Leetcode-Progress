@@ -204,6 +204,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0037-sudoku-solver](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0037-sudoku-solver/) | Hard |
+| [0138-copy-list-with-random-pointer](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0138-copy-list-with-random-pointer/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0160-intersection-of-two-linked-lists/) | Easy |
 | [0496-next-greater-element-i](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0525-contiguous-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0525-contiguous-array/) | Medium |
@@ -271,6 +272,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0023-merge-k-sorted-lists](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0023-merge-k-sorted-lists/) | Hard |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
+| [0138-copy-list-with-random-pointer](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0138-copy-list-with-random-pointer/) | Medium |
 | [0148-sort-list](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0148-sort-list/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0160-intersection-of-two-linked-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0206-reverse-linked-list/) | Easy |
