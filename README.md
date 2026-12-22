@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0168-excel-sheet-column-title](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0168-excel-sheet-column-title/) | Easy |
 | [0257-binary-tree-paths](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0257-binary-tree-paths/) | Easy |
 | [0282-expression-add-operators](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0282-expression-add-operators/) | Hard |
+| [0402-remove-k-digits](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0402-remove-k-digits/) | Medium |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0537-complex-number-multiplication](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0537-complex-number-multiplication/) | Medium |
 | [0541-reverse-string-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0541-reverse-string-ii/) | Easy |
@@ -142,6 +143,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0055-jump-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0055-jump-game/) | Medium |
+| [0402-remove-k-digits](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0402-remove-k-digits/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0410-split-array-largest-sum/) | Hard |
 | [0605-can-place-flowers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0605-can-place-flowers/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1903-largest-odd-number-in-string/) | Easy |
@@ -250,6 +252,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0155-min-stack](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0173-binary-search-tree-iterator/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0234-palindrome-linked-list/) | Easy |
+| [0402-remove-k-digits](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0402-remove-k-digits/) | Medium |
 | [0445-add-two-numbers-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0445-add-two-numbers-ii/) | Medium |
 | [0496-next-greater-element-i](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0503-next-greater-element-ii/) | Medium |
@@ -548,6 +551,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0402-remove-k-digits](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0503-next-greater-element-ii/) | Medium |
 | [0901-online-stock-span](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0901-online-stock-span/) | Medium |
