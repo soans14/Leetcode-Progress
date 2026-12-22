@@ -112,6 +112,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
 | [2274-maximum-consecutive-floors-without-special-floors](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2274-maximum-consecutive-floors-without-special-floors/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
@@ -260,6 +261,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1472-design-browser-history](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1472-design-browser-history/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -551,6 +553,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0901-online-stock-span](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0901-online-stock-span/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0907-sum-of-subarray-minimums/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2104-sum-of-subarray-ranges/) | Medium |
 ## Iterator
 | Problem Name | Difficulty |
 | ------- | ------- |
