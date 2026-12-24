@@ -119,6 +119,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2274-maximum-consecutive-floors-without-special-floors](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2274-maximum-consecutive-floors-without-special-floors/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2295-replace-elements-in-an-array/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [2568-minimum-impossible-or](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2568-minimum-impossible-or/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -547,6 +548,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1227-airplane-seat-assignment-probability](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1227-airplane-seat-assignment-probability/) | Medium |
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1503-last-moment-before-all-ants-fall-out-of-a-plank/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2396-strictly-palindromic-number/) | Medium |
+| [2568-minimum-impossible-or](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2568-minimum-impossible-or/) | Medium |
 | [2745-construct-the-longest-new-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2745-construct-the-longest-new-string/) | Medium |
 | [3227-vowels-game-in-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3227-vowels-game-in-a-string/) | Medium |
 ## Probability and Statistics
@@ -600,6 +602,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0078-subsets](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0090-subsets-ii/) | Medium |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0405-convert-a-number-to-hexadecimal/) | Easy |
+| [2568-minimum-impossible-or](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2568-minimum-impossible-or/) | Medium |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3566-partition-array-into-two-equal-product-subsets/) | Medium |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3955-valid-binary-strings-with-cost-limit/) | Medium |
