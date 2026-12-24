@@ -139,6 +139,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1227-airplane-seat-assignment-probability](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1227-airplane-seat-assignment-probability/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2745-construct-the-longest-new-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2745-construct-the-longest-new-string/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -150,6 +151,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1903-largest-odd-number-in-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1903-largest-odd-number-in-string/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [2745-construct-the-longest-new-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2745-construct-the-longest-new-string/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3789-minimum-cost-to-acquire-required-items/) | Medium |
@@ -200,6 +202,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1922-count-good-numbers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1922-count-good-numbers/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2396-strictly-palindromic-number/) | Medium |
 | [2409-count-days-spent-together](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/2409-count-days-spent-together/) | Easy |
+| [2745-construct-the-longest-new-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2745-construct-the-longest-new-string/) | Medium |
 | [3227-vowels-game-in-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3227-vowels-game-in-a-string/) | Medium |
 | [3360-stone-removal-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3360-stone-removal-game/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -544,6 +547,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1227-airplane-seat-assignment-probability](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1227-airplane-seat-assignment-probability/) | Medium |
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1503-last-moment-before-all-ants-fall-out-of-a-plank/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2396-strictly-palindromic-number/) | Medium |
+| [2745-construct-the-longest-new-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2745-construct-the-longest-new-string/) | Medium |
 | [3227-vowels-game-in-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3227-vowels-game-in-a-string/) | Medium |
 ## Probability and Statistics
 | Problem Name | Difficulty |
