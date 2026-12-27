@@ -36,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3561-resulting-string-after-adjacent-removals](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3955-valid-binary-strings-with-cost-limit/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -54,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3498-reverse-degree-of-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -212,6 +214,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3789-minimum-cost-to-acquire-required-items/) | Medium |
+| [3894-traffic-signal-color](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3894-traffic-signal-color/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
