@@ -415,6 +415,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0513-find-bottom-left-tree-value](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0690-employee-importance](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0690-employee-importance/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0797-all-paths-from-source-to-target/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1305-all-elements-in-two-binary-search-trees/) | Medium |
 ## Binary Tree
@@ -461,6 +462,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0513-find-bottom-left-tree-value](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0690-employee-importance](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0690-employee-importance/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0797-all-paths-from-source-to-target/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -636,6 +638,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0216-combination-sum-iii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0216-combination-sum-iii/) | Medium |
 | [0257-binary-tree-paths](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0257-binary-tree-paths/) | Easy |
 | [0282-expression-add-operators](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0282-expression-add-operators/) | Hard |
+| [0797-all-paths-from-source-to-target](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0797-all-paths-from-source-to-target/) | Medium |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/3955-valid-binary-strings-with-cost-limit/) | Medium |
 ## Bit Manipulation
@@ -671,4 +674,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0023-merge-k-sorted-lists/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0797-all-paths-from-source-to-target/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0797-all-paths-from-source-to-target/) | Medium |
 <!---LeetCode Topics End-->
