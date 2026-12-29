@@ -88,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0605-can-place-flowers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0605-can-place-flowers/) | Easy |
 | [0622-design-circular-queue](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0622-design-circular-queue/) | Medium |
 | [0641-design-circular-deque](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0641-design-circular-deque/) | Medium |
+| [0690-employee-importance](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0690-employee-importance/) | Medium |
 | [0729-my-calendar-i](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0729-my-calendar-i/) | Medium |
 | [0735-asteroid-collision](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0735-asteroid-collision/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0875-koko-eating-bananas/) | Medium |
@@ -230,6 +231,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0219-contains-duplicate-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0219-contains-duplicate-ii/) | Easy |
 | [0496-next-greater-element-i](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0525-contiguous-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0525-contiguous-array/) | Medium |
+| [0690-employee-importance](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0690-employee-importance/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1357-apply-discount-every-n-orders/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
@@ -385,6 +387,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0450-delete-node-in-a-bst](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0450-delete-node-in-a-bst/) | Medium |
 | [0513-find-bottom-left-tree-value](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0690-employee-importance](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0690-employee-importance/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0701-insert-into-a-binary-search-tree/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
@@ -411,6 +414,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0437-path-sum-iii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0437-path-sum-iii/) | Medium |
 | [0513-find-bottom-left-tree-value](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0690-employee-importance](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0690-employee-importance/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1305-all-elements-in-two-binary-search-trees/) | Medium |
 ## Binary Tree
@@ -456,6 +460,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0513-find-bottom-left-tree-value](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0690-employee-importance](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0690-employee-importance/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1267-count-servers-that-communicate/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
