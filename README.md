@@ -118,6 +118,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1823-find-the-winner-of-the-circular-game/) | Medium |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1828-queries-on-number-of-points-inside-a-circle/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1901-find-a-peak-element-ii/) | Medium |
 | [1929-concatenation-of-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1929-concatenation-of-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -212,6 +213,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1513-number-of-substrings-with-only-1s](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1513-number-of-substrings-with-only-1s/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1823-find-the-winner-of-the-circular-game/) | Medium |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1828-queries-on-number-of-points-inside-a-circle/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1903-largest-odd-number-in-string/) | Easy |
 | [1922-count-good-numbers](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1922-count-good-numbers/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/2396-strictly-palindromic-number/) | Medium |
@@ -561,6 +563,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0223-rectangle-area](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0223-rectangle-area/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0973-k-closest-points-to-origin/) | Medium |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1828-queries-on-number-of-points-inside-a-circle/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
