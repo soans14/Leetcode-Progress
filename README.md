@@ -80,6 +80,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0209-minimum-size-subarray-sum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0209-minimum-size-subarray-sum/) | Medium |
 | [0216-combination-sum-iii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0216-combination-sum-iii/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0219-contains-duplicate-ii/) | Easy |
+| [0239-sliding-window-maximum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0239-sliding-window-maximum/) | Hard |
 | [0410-split-array-largest-sum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0410-split-array-largest-sum/) | Hard |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0496-next-greater-element-i](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
@@ -252,6 +253,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0209-minimum-size-subarray-sum/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/0219-contains-duplicate-ii/) | Easy |
+| [0239-sliding-window-maximum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0239-sliding-window-maximum/) | Hard |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/3364-minimum-positive-sum-subarray/) | Easy |
 ## Prefix Sum
@@ -366,6 +368,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0239-sliding-window-maximum/) | Hard |
 | [0622-design-circular-queue](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0622-design-circular-queue/) | Medium |
 | [0641-design-circular-deque](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0641-design-circular-deque/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1700-number-of-students-unable-to-eat-lunch/) | Easy |
@@ -590,6 +593,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0023-merge-k-sorted-lists/) | Hard |
+| [0239-sliding-window-maximum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0239-sliding-window-maximum/) | Hard |
 | [0973-k-closest-points-to-origin](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0973-k-closest-points-to-origin/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
@@ -705,4 +709,9 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0084-largest-rectangle-in-histogram/) | Hard |
+| [0239-sliding-window-maximum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0239-sliding-window-maximum/) | Hard |
+## Monotonic Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Hard/0239-sliding-window-maximum/) | Hard |
 <!---LeetCode Topics End-->
