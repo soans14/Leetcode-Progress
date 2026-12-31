@@ -693,6 +693,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Medium/0797-all-paths-from-source-to-target/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/soans14/Leetcode-Progress/tree/main/LeetCode/Easy/1791-find-center-of-star-graph/) | Easy |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
